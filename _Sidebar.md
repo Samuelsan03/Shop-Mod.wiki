@@ -1,2 +1,2 @@
 ## Guide
-- [How to modify your own Shop Mod](#how-to-modify-your-own-shop-mod)
+- [How to modify your own Shop Mod](#How-to-modify-your-own-Shop-Mod)
