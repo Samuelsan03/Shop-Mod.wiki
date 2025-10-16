@@ -32,6 +32,26 @@ Once you've pasted the template, simply change the values to match the item or b
 
 It would look like this
 
-<img width="755" height="664" alt="image" src="https://github.com/user-attachments/assets/053a45fc-1d6f-4036-be48-dcdd7ef13695" />
+<img width="675" height="477" alt="image" src="https://github.com/user-attachments/assets/3a262052-3b82-4c07-be8d-90eca9d7c9c3" />
 
+Important note: Before placing your favorite items, it depends on some of them. If you will put some weapons like the Musket, Crossbow, Bow and others. Remember to put the "Block" at the end of the item because if you only put their name, it will not appear. It is better to place it that way and with other items too, although it depends on their ID.
 
+Now simply save the change. If you're on a PC, press Ctrl + S and that's it. On mobile, just hit the save button and you're done. All that's left is to test whether it works or not, and that's it.
+
+This is the final result:
+
+![Screenshot_20251016_165256_com_candy_survivalcraftAPI1_5_MainActivity_edit_215127535551975](https://github.com/user-attachments/assets/705f030e-900c-42ea-9d38-150f129a7140)
+
+Now, if you want to add items from other mods, just follow the same process: extract the mod into a folder, then look for the .csv file that lists the items and their names. In that file, go to the Class Name section this is where the item identifiers are listed. For example, I’ll use the Guns Mod as shown in the following screenshot. (You can open the file with Excel by default, or use Visual Studio Code if the Mandarin characters appear corrupted.)
+
+<img width="379" height="178" alt="image" src="https://github.com/user-attachments/assets/4c506be7-bfbe-4c96-a84b-e5a556decad8" />
+
+----
+
+<img width="88" height="417" alt="image" src="https://github.com/user-attachments/assets/37b342b8-15fe-4a06-8d24-5717769fd763" />
+
+Now, just copy that item name into the appropriate category and repeat the same process.
+
+<img width="672" height="368" alt="image" src="https://github.com/user-attachments/assets/de954fe5-fbc0-4bed-bb7c-cc1854285e39" />
+
+After that, just save the file and test it to see if it works. Keep in mind that not all items are listed in .csv files—some mods may include them in a .dll or other types of files. That’s why I recommend exploring the mod’s structure on your own to locate where those items are defined. Now go ahead and try out your custom Shop Mod!
